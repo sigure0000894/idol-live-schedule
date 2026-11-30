@@ -198432,5 +198432,50 @@
     "prefecture": null,
     "source": "TicketDive（新着エントリー）",
     "firstSeen": "2026-11-29T19:55:23Z"
+  },
+  "https://livepocket.jp/e/1201_aoharu": {
+    "title": "アオハル√ me平日公演",
+    "group": "アオハル√ me",
+    "date": "2026-12-01",
+    "venue": "888-世界イチ推せるハウス-（福岡県）",
+    "prefecture": "福岡県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-11-30T02:28:23Z"
+  },
+  "https://livepocket.jp/e/jde6s": {
+    "title": "Panic Monster !n Wonderland『QOQツアー名古屋個別オフ会』",
+    "group": "Panic Monster !n Wonderland",
+    "date": "2026-12-05",
+    "venue": "名古屋市内(アンケートに記載ございます)（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-11-30T02:28:23Z"
+  },
+  "https://livepocket.jp/e/962k3": {
+    "title": "キュン!?恋堕ちキューピッド『QOQツアー名古屋個別オフ会』",
+    "group": "キュン!?恋堕ちキューピッド",
+    "date": "2026-12-05",
+    "venue": "名古屋市内(アンケートに記載ございます)（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-11-30T02:28:23Z"
+  },
+  "https://livepocket.jp/e/6_ot8": {
+    "title": "べぃみぃカップル1日店長イベント",
+    "group": "べぃみぃカップル1日店長イベント",
+    "date": "2026-12-05",
+    "venue": "吉祥寺PARCO4階（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-11-30T02:28:23Z"
+  },
+  "https://livepocket.jp/e/sakura_graduation_live": {
+    "title": "JK脳内会議 vol.2 & ミニライブ",
+    "group": "SAKURA GRADUATION / Aira / Aoi / Mirei",
+    "date": "2026-12-05",
+    "venue": "世界アイドル共和国 5F WORLD DREAM STAGE（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-11-30T02:28:23Z"
   }
 }
