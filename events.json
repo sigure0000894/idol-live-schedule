@@ -204516,5 +204516,23 @@
     "prefecture": "東京都",
     "source": "livepocket（ファン・アイドル）",
     "firstSeen": "2026-12-05T15:07:15Z"
+  },
+  "https://ticketdive.com/event/nonfic_1208": {
+    "title": "【のんふぃく！】12/8リリースイベント購入優先整理券",
+    "group": "【のんふぃく！】12/8リリースイベント購入優先整理券",
+    "date": "2026-12-08",
+    "venue": "ららぽーと立川立飛 2Fイベント広場",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-05T23:48:30Z"
+  },
+  "https://ticketdive.com/event/heroinesleague-20261211": {
+    "title": "HEROINES LEAGUE 入れ替え戦Vol.2",
+    "group": "HEROINES LEAGUE 入れ替え戦Vol.2",
+    "date": "2026-12-11",
+    "venue": "COMTEC PORTBASE",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-05T23:48:30Z"
   }
 }
