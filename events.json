@@ -204534,5 +204534,50 @@
     "prefecture": null,
     "source": "TicketDive（新着エントリー）",
     "firstSeen": "2026-12-05T23:48:30Z"
+  },
+  "https://livepocket.jp/e/ymfanmeetingvol1": {
+    "title": "まくらと交信中 vol.1",
+    "group": "柚羽まくら",
+    "date": "2027-01-30",
+    "venue": "BaseEase（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-06T05:23:51Z"
+  },
+  "https://livepocket.jp/e/251261229": {
+    "title": "251 presents Ignition!!!〜 Year End Special 2026 〜",
+    "group": "HUMANDRIVE / 東京カメレオン / SPIKY SHORT CAKE？ / 落果 / 大島正太 / sakipa / N.R.R",
+    "date": "2026-12-29",
+    "venue": "CLUB251（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-06T05:23:51Z"
+  },
+  "https://livepocket.jp/e/2fir1": {
+    "title": "「SHIBUYA KAWAII SUPER LIVE」渋谷フィルムロール☆日曜ロードショー編",
+    "group": "「SHIBUYA KAWAII SUPER LIVE」渋谷フィルムロール☆日曜ロードショー編",
+    "date": "2026-12-13",
+    "venue": "澁谷近未来会館（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-06T05:23:51Z"
+  },
+  "https://livepocket.jp/e/teipn": {
+    "title": "CYCLONE pre. “SCENE”",
+    "group": "mezcolanza / マゼランソーシャルバケーション / unRealless / G.O.T.Y.",
+    "date": "2027-01-21",
+    "venue": "SHIBUYA CYCLONE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-06T05:23:51Z"
+  },
+  "https://livepocket.jp/e/re06_": {
+    "title": "シリウスへ翔べ！～冬の夜空に輝く大三角形の星の如く渋く煌めく３つのバンドによる饗宴～",
+    "group": "Almond Three / TRITON / Monarque la Faon",
+    "date": "2027-02-06",
+    "venue": "まほろ座 MACHIDA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-06T05:23:51Z"
   }
 }
