@@ -205848,5 +205848,266 @@
     "prefecture": null,
     "source": "livepocket（ファン・アイドル）",
     "firstSeen": "2026-12-07T05:46:15Z"
+  },
+  "https://livepocket.jp/e/xxwd3": {
+    "title": "1/24(日)二部：藤森元生の話すほどでもないけどトーク＆ライブ",
+    "group": "藤森元生(SAKANAMON)",
+    "date": "2027-01-24",
+    "venue": "CARA GALLERY（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/xh6jp": {
+    "title": "1/24(日)一部：藤森元生の話すほどでもないけどトーク＆ライブ",
+    "group": "藤森元生(SAKANAMON)",
+    "date": "2027-01-24",
+    "venue": "CARA GALLERY（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/8qc9k": {
+    "title": "1/23(土)二部：藤森元生の話すほどでもないけどトーク＆ライブ",
+    "group": "藤森元生(SAKANAMON)",
+    "date": "2027-01-23",
+    "venue": "CARA GALLERY（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/ihzys": {
+    "title": "1/23(土)一部：藤森元生の話すほどでもないけどトーク＆ライブ",
+    "group": "藤森元生(SAKANAMON)",
+    "date": "2027-01-23",
+    "venue": "CARA GALLERY（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/twb88": {
+    "title": "「anGLe pre.御三家新年会-GO FISHと後藤まりこと植野隆司-」",
+    "group": "後藤まりこ / GO FISH / 植野隆司",
+    "date": "2027-01-17",
+    "venue": "青山月見ル君想フ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/6theb": {
+    "title": "【deep dive utopia】",
+    "group": "すこちゃんずっ！ / もしもFortissimo / 小杉ゆん / DELICIOUS×SPY",
+    "date": "2027-01-07",
+    "venue": "下北沢SHELTER（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/favezone20270108": {
+    "title": "FaveZone～New Year～",
+    "group": "幽獄パレード / キミトソラ / POPCOORN / ELVA / B/JeweL / Aroma Fancy / ふぇんりる",
+    "date": "2027-01-08",
+    "venue": "ROCKTOWN（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/fvkos": {
+    "title": "<Big>",
+    "group": "松山晃太(BYEE the ROUND/ GRAND FAMILY ORCHESTRA)  / 千野隆尋(GOOD ON THE REEL)  / 河内健悟",
+    "date": "2027-01-28",
+    "venue": "下北沢Laguna（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/j7zdh": {
+    "title": "【湯けむりステージ】Cool-X　第二部",
+    "group": "Cool-X",
+    "date": "2026-12-13",
+    "venue": "おふろcafé湯守座　劇場（三重県）",
+    "prefecture": "三重県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/mv71c": {
+    "title": "１２月１３日(日)　バンビーナ撮影会　由希",
+    "group": "１２月１３日(日)　バンビーナ撮影会　由希",
+    "date": "2026-12-13",
+    "venue": "STUDIO LIP 明大前（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/8cgch": {
+    "title": "１２月１３日(日)　バンビーナ撮影会　うちの",
+    "group": "１２月１３日(日)　バンビーナ撮影会　うちの",
+    "date": "2026-12-13",
+    "venue": "STUDIO LIP 明大前（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/rs0z0": {
+    "title": "MISHIMALIVE♡Vol.31",
+    "group": "三島京華 / 有沢澪風 / 倉丸莉子 / 小松穂葉 / 逢来りん / 田中那実 / マドロミ・サイドエフェクト / カヨン",
+    "date": "2026-12-13",
+    "venue": "原宿ストロボカフェ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/gyd_4": {
+    "title": "meltyamour現体制ラストライブ",
+    "group": "meltyamour",
+    "date": "2026-12-13",
+    "venue": "TwinBoxGARAGE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/n-vbx": {
+    "title": "【通販】12/13(日) 赤瀬翔子  座・宴会",
+    "group": "赤瀬翔子",
+    "date": "2026-12-13",
+    "venue": "LEFKADA新宿（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/v7m9-": {
+    "title": "【チケット】12/13(日) 赤瀬翔子  座・宴会",
+    "group": "赤瀬翔子",
+    "date": "2026-12-13",
+    "venue": "LEFKADA新宿（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/3b04i": {
+    "title": "みくちゃん生誕企画2026 カンパ金出資のお願い",
+    "group": "みくちゃん生誕企画2026 カンパ金出資のお願い",
+    "date": "2026-12-13",
+    "venue": "なし（新潟県）",
+    "prefecture": "新潟県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/6085-": {
+    "title": "三上枝織・津田美波の今年もおつかれ！大忘年会",
+    "group": "三上枝織 / 津田美波",
+    "date": "2026-12-13",
+    "venue": "グレースバリ池袋本店 バハマール（2階）（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/ecpdn": {
+    "title": "12月13日　美少女撮影会（瀬海優那）",
+    "group": "12月13日　美少女撮影会（瀬海優那）",
+    "date": "2026-12-13",
+    "venue": "チェリッシュスタジオ3号館（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/8ps-z": {
+    "title": "12月みゆっちバー",
+    "group": "新木美優 / 柴田茉莉",
+    "date": "2026-12-13",
+    "venue": "大森（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/hz-2_": {
+    "title": "12/13 たろにもクリスマスパーティー🎄",
+    "group": "12/13 たろにもクリスマスパーティー🎄",
+    "date": "2026-12-13",
+    "venue": "都内某所（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/1jljd": {
+    "title": "コラボカフェ開催記念イベント　～宮村優子、メイドになりました！(仮)～",
+    "group": "宮村 優子",
+    "date": "2026-12-13",
+    "venue": "キュアメイドカフェ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/6vi1l": {
+    "title": "2026年 おしゅし忘年会",
+    "group": "2026年 おしゅし忘年会",
+    "date": "2026-12-13",
+    "venue": "渋谷のお寿司屋さん（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/ctzfw": {
+    "title": "『UNiT vol.29 無銭LIVE』",
+    "group": "BLACK SNOW / MELOPHORiA / Ø EDEN",
+    "date": "2026-12-13",
+    "venue": "新宿motion（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/9p9d8": {
+    "title": "Vtu”Bar”　竹辺 莉央　12/13　海風堂ch.キッチンカー～５周年記念イベント～",
+    "group": "Vtu”Bar”　竹辺 莉央　12/13　海風堂ch.キッチンカー～５周年記念イベント～",
+    "date": "2026-12-13",
+    "venue": "オンライン",
+    "prefecture": null,
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/rguz3": {
+    "title": "『GANGDEMIC QOQツアー大阪オフ会』",
+    "group": "GANGDEMIC",
+    "date": "2026-12-13",
+    "venue": "大阪市内(アンケートに記載ございます)（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/otu7t": {
+    "title": "ルシフェルの園。『QOQツアー大阪個別オフ会』",
+    "group": "ルシフェルの園。",
+    "date": "2026-12-13",
+    "venue": "大阪市内(アンケートに記載ございます)（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://livepocket.jp/e/oyvu6": {
+    "title": "憑依中毒-シャーマンホリック『QOQツアー大阪個別オフ会』",
+    "group": "憑依中毒-シャーマンホリック-",
+    "date": "2026-12-13",
+    "venue": "大阪市内(アンケートに記載ございます)（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-07T18:14:19Z"
+  },
+  "https://ticketdive.com/event/VFp3dpZW5mzbbLm3cisk": {
+    "title": "【12/9】リリースイベントCD購入整理券 @ ららぽーと福岡",
+    "group": "【12/9】リリースイベントCD購入整理券 @ ららぽーと福岡",
+    "date": "2026-12-09",
+    "venue": "ららぽーと福岡",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-07T18:14:24Z"
+  },
+  "https://ticketdive.com/event/heroinesleague-20261217": {
+    "title": "HEROINES LEAGUE 入れ替え戦Vol.3",
+    "group": "HEROINES LEAGUE 入れ替え戦Vol.3",
+    "date": "2026-12-17",
+    "venue": "Zepp Haneda",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-07T18:14:24Z"
   }
 }
