@@ -212742,5 +212742,23 @@
     "prefecture": null,
     "source": "TicketDive（新着エントリー）",
     "firstSeen": "2026-12-16T19:20:11Z"
+  },
+  "https://livepocket.jp/e/ueno1217": {
+    "title": "アイテムはてるてるのみ単独公演〜少し早めのサンタ編〜",
+    "group": "アイテムはてるてるのみ単独公演〜少し早めのサンタ編〜",
+    "date": "2026-12-17",
+    "venue": "SPACE UENO（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-17T01:46:29Z"
+  },
+  "https://livepocket.jp/e/mini1219": {
+    "title": "アナフェス名古屋mini vol.332 vol.333",
+    "group": "アナフェス名古屋mini vol.332 vol.333",
+    "date": "2026-12-19",
+    "venue": "伏見ダイナマイトホール（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-17T01:46:29Z"
   }
 }
