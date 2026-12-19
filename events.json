@@ -217395,5 +217395,1301 @@
     "prefecture": null,
     "source": "TicketDive（新着エントリー）",
     "firstSeen": "2026-12-19T11:31:41Z"
+  },
+  "https://livepocket.jp/e/v94-s": {
+    "title": "ブチ抜く吉田たちの集い〜2027冬〜",
+    "group": "吉田靖直(トリプルファイヤー)",
+    "date": "2027-02-14",
+    "venue": "阿佐ヶ谷ロフトA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/z9311": {
+    "title": "バクシーシ山下の還暦シークレット上映会 in 阿佐ヶ谷ロフトA",
+    "group": "カンパニー松尾 / バクシーシ山下",
+    "date": "2027-01-27",
+    "venue": "阿佐ヶ谷ロフトA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/liner129": {
+    "title": "【LINER LINER】",
+    "group": "Dimrays / 闇雲 / シュレーディンガーの犬 / DREAMY / icontinew / 神様の言う通り / MAGMAZ / BOWRAW",
+    "date": "2027-01-29",
+    "venue": "新宿ANTIKNOCK（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/yoake1111": {
+    "title": "中村晃トークショー",
+    "group": "中村晃トークショー",
+    "date": "2027-01-21",
+    "venue": "タカトリグループホールディングス白壁ホール（福岡県）",
+    "prefecture": "福岡県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/0327_50th": {
+    "title": "50th BIRTHDAY SHOW",
+    "group": "TRAëLL",
+    "date": "2027-03-27",
+    "venue": "渋谷音楽堂（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/sevendeuce2027": {
+    "title": "Seven Deuce 1st LIVE TOUR 2027 ~Material~",
+    "group": "Seven Deuce",
+    "date": "2027-01-30",
+    "venue": "TEMPOハーバーシアター（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/26_1221": {
+    "title": "Xmas Live",
+    "group": "猫猫猫はう / 執事とメイド / 汐華政宗",
+    "date": "2026-12-21",
+    "venue": "GRIT at Shibuya（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/n94u7": {
+    "title": "B/JeweL X'MAS LIVE",
+    "group": "B/JeweL",
+    "date": "2026-12-21",
+    "venue": "Yogibo META VALLEY（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/r57i-": {
+    "title": "12/21(月) オンラインイベント 鈴木南美さん",
+    "group": "鈴木南美さん",
+    "date": "2026-12-21",
+    "venue": "smoothオンライン（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/h82z4": {
+    "title": "12/21(月) オンラインイベント 川井 栞さん",
+    "group": "川井 栞さん",
+    "date": "2026-12-21",
+    "venue": "smoothオンライン （東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/marin1221": {
+    "title": "『超超超☆海人祭』",
+    "group": "『超超超☆海人祭』",
+    "date": "2026-12-21",
+    "venue": "Zepp NAGOYA（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/otonarivol18": {
+    "title": "OTONARI Vol.18",
+    "group": "ヒカリトナリ",
+    "date": "2026-12-21",
+    "venue": "SOUNDNOTE秋葉原（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/st2me": {
+    "title": "『 IS SHiT vol.53-年末SP- 』",
+    "group": "マッシュアップ / ピーターパンシンドローム / イリーガルポップ",
+    "date": "2026-12-21",
+    "venue": "吉祥寺CLUB SEATA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ir8l5": {
+    "title": "12/21 【RINX対バンライブ】アトリエ 1部 LL.ネコ.AT.AN",
+    "group": "Lip Lapin / Astria / あふぬん / 寝るねこは良く育つ。",
+    "date": "2026-12-21",
+    "venue": "アトリエ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/a7gz_": {
+    "title": "12/21【RINX対バンライブ】2部 LL.ネコ.AT.AN",
+    "group": "あふぬん / Lip Lapin / Astria / 寝るねこは良く育つ。",
+    "date": "2026-12-21",
+    "venue": "アトリエ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ocba7": {
+    "title": "B/JeweL Sチケット",
+    "group": "B/JeweL",
+    "date": "2026-12-21",
+    "venue": "Yogibo META VALLEY（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/56n6z": {
+    "title": "【RX対バン】 12/21  キャッツホール 1部 L! GZ 黄泉 RH TA",
+    "group": "リリス / ぐずり。 / 黄泉ノ徒  / ロイヤルハーツ / ティアーズアリア",
+    "date": "2026-12-21",
+    "venue": "キャッツホール（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/8yyb3": {
+    "title": "【RX対バン】12/21  キャッツホール 2部 L! TA 黄泉 BR",
+    "group": "リリス / 黄泉ノ徒  / ティアーズアリア / Berreta",
+    "date": "2026-12-21",
+    "venue": "キャッツホール（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/122102": {
+    "title": "LOVE SPEARS瀬南あやの『すぴらじっ！』",
+    "group": "LOVE SPEARS / MC 瀬南あや",
+    "date": "2026-12-21",
+    "venue": "五反田Gスクエア（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/122101": {
+    "title": "pu☆chiのラジオ番組『ぷちぷち』",
+    "group": "pu☆chi / MC 鈴野なご実",
+    "date": "2026-12-21",
+    "venue": "五反田Gスクエア（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/6716n": {
+    "title": "iDOLiX第3号発行記念主催",
+    "group": "VINANSHI / サドマゾ / 『I'Z』 / .Roach / 剣豪スレイヤー / レミニセンスパレード / ~ KNIGHT of ROUND'z ~  / OWL//ANTHEM / プレアデス / 極愛パラッドクス / MELT THE BULLET / ΣVOL / First Fl∞r / Lovely Trip / READY KITTY / DIARIS / Heart❤︎BoX / キミノウィルス / ENMA / ROMAN / #ハイライト / 夜も眠れない / SUTENEKO",
+    "date": "2026-12-21",
+    "venue": "川崎CLUB CITTA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/banana": {
+    "title": "【大阪単独公演】マジでばびでぶー vol.19",
+    "group": "Magi♡9",
+    "date": "2026-12-21",
+    "venue": "BANANA HALL（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/x0w8w": {
+    "title": "CASHA DEBUT ONE MAN LIVE",
+    "group": "CASHA",
+    "date": "2026-12-22",
+    "venue": "恵比寿CreAto（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/wt1x2": {
+    "title": "TRAZ DEBUT ONE MAN LIVE",
+    "group": "TRAZ",
+    "date": "2026-12-22",
+    "venue": "恵比寿CreAto（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/20261222labsync": {
+    "title": "#Lab♡Sync Zepp TOUR 2026【CHU♡華パラダイス】@KT Zepp Yokohama",
+    "group": "#らぶしっく / #Luvless",
+    "date": "2026-12-22",
+    "venue": "KT Zepp Yokohama（神奈川県）",
+    "prefecture": "神奈川県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/funparty_tokyo": {
+    "title": "FUN×FUN 2026 LIVE TOUR「FUN×PARTY」東京公演",
+    "group": "FUN×FUN 2026 LIVE TOUR「FUN×PARTY」東京公演",
+    "date": "2026-12-22",
+    "venue": "恵比寿LIQUIDROOM（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/l4dhi": {
+    "title": "え〜すけのソロイベント その21～STVK（スマ・トキ・ブイ・キン）～",
+    "group": "え〜すけ",
+    "date": "2026-12-22",
+    "venue": "DD LIVE CAFE cosmic!!（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/il1q8": {
+    "title": "永久のLovin'Struck ４th Anniversary LIVE～４年分、全部愛してる♡〜",
+    "group": "永久のLovin’Struck",
+    "date": "2026-12-22",
+    "venue": "ENSQUARE LIVE HALL（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/dlmik": {
+    "title": "NO X OVER 定期公演【最速抽選先行】",
+    "group": "HIROKI / FUMIYA / KENSEI",
+    "date": "2026-12-22",
+    "venue": "新宿STAR CRANE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/2pqhr": {
+    "title": "NO X OVER定期公演【一般先着&お友達紹介】",
+    "group": "HIROKI / KENSEI / FUMIYA",
+    "date": "2026-12-22",
+    "venue": "新宿STARCRANE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/hkeqr": {
+    "title": "12/22(火) 音琴るいのひとりぺちズム６　配信オンリーでこっそりヤッてみます！",
+    "group": "音琴るい",
+    "date": "2026-12-22",
+    "venue": "LEFKADA新宿（その他）",
+    "prefecture": null,
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/yamato2027calendar": {
+    "title": "駿河ヤマト 2027年カレンダー発売記念 お渡し会イベント",
+    "group": "駿河ヤマト",
+    "date": "2026-12-22",
+    "venue": "ROPPONGI C*LAPS 六本木クラップス（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/cutalche_20261222_christmas": {
+    "title": "キュータルチェ ROAD TO SELENE -クリスマス公演 後編-",
+    "group": "キュータルチェ",
+    "date": "2026-12-22",
+    "venue": "新宿ヘッドパワー（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ylnsm": {
+    "title": "WIZ vol.1",
+    "group": "Hynata",
+    "date": "2026-12-22",
+    "venue": "新宿ファンタジーホール2（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/v52fw": {
+    "title": "【2部制】柏木雫Xmasチェキ会【リアル＆オンライン】",
+    "group": "柏木雫",
+    "date": "2026-12-22",
+    "venue": "オンライン",
+    "prefecture": null,
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/dogrun_261222": {
+    "title": "『犬乱騒動 ~DOGЯUN PARTY~ vol.80』( UNDEЯDOG単独公演 )",
+    "group": "UNDEЯ DOG",
+    "date": "2026-12-22",
+    "venue": "渋谷音楽堂（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/itsuki-bd": {
+    "title": "双葉いつき生誕祭2026【怪 - まだ、誰も知らない私。】",
+    "group": "マイナーガール / 双葉いつき",
+    "date": "2026-12-22",
+    "venue": "下北沢MOSAiC（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/oi0tz": {
+    "title": "【東京販売ページ】✦⋆⛓️Cult of ənigma 東名阪ツアー⛓️⋆✦ 【 悪夢転生🌙】",
+    "group": "Cult of ənigma",
+    "date": "2026-12-22",
+    "venue": "udagawaGARRET（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/jiwakite_261222": {
+    "title": "『 じわっと侵食中 vol.12 』( じわっときてる単独公演 )",
+    "group": "じわっときてる",
+    "date": "2026-12-22",
+    "venue": "渋谷音楽堂（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/diabell_1222_1": {
+    "title": "やみおちっvol30　[1部]",
+    "group": "diabell",
+    "date": "2026-12-22",
+    "venue": "holiday shinjuku（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/diabell_1222_2": {
+    "title": "やみおちっvol30　[2部]",
+    "group": "diabell",
+    "date": "2026-12-22",
+    "venue": "holiday shinjuku（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/q5adq": {
+    "title": "【#バチャサミ】VIRTUAL IDOL SUMMIT IN ANTHEM AKIBA Vol.8",
+    "group": "えのぐ / 鈴木あんず / 白藤環 / 日向奈央 / 明地まどか / アイデス",
+    "date": "2026-12-22",
+    "venue": "ANTHEM AKIBA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/drj23": {
+    "title": "声優ライブ こえとね～Christmas Special 2026～",
+    "group": "相坂優歌／17s’メイドカフェ",
+    "date": "2026-12-22",
+    "venue": "上野恩賜公園 野外ステージ（水上音楽堂）（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/b3sgf": {
+    "title": "12/22(火)1部自社対バンPixy Ainsel Filene らっきぃとりがー あまでじ Astell 暁 革命軍",
+    "group": "あまでじ / Astell / らっきぃとりが〜 / Ainsel / 革命軍 / 暁 / Filene / Pixy",
+    "date": "2026-12-22",
+    "venue": "キャメロット（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ayng-": {
+    "title": "12/22(火)<無銭>3部 欲愛Dystopiaデビュー ワンマンライブ",
+    "group": "欲愛Dystopia",
+    "date": "2026-12-22",
+    "venue": "キャメロット（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/odorimasu22": {
+    "title": "ODORIMASU vol.22",
+    "group": "Heyhe1",
+    "date": "2026-12-22",
+    "venue": "Mizu no oto（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/fm562": {
+    "title": "谷藤と過ごすクリスマス&大忘年会",
+    "group": "谷藤海咲",
+    "date": "2026-12-22",
+    "venue": "テールくんはカレー屋さん。（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/qryog": {
+    "title": "研究生単独公演「研究の成果を発表します！」\tの先行物販整理券",
+    "group": "ディアステージ研究生",
+    "date": "2026-12-22",
+    "venue": "高円寺HIGH（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/d2d8j": {
+    "title": "推しナンデス！vol.33 ～今回は桜庭うれあと忘年会ナンデス",
+    "group": "桜庭うれあ",
+    "date": "2026-12-22",
+    "venue": "LEFKADA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/y8i1h": {
+    "title": "キミの主人公定期公演vol.19『君と描く物語~X'mas Party~』",
+    "group": "キミの主人公 / わんキル / Vive / プリンセス物語 / なないろ∞ミルキーウェイ / アオノツヅキ",
+    "date": "2026-12-22",
+    "venue": "SoundSpaceDEEP（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/girlstalk12": {
+    "title": "真夜中のGirlｓTalk公開収録Vol.12【12月22日】",
+    "group": "天野ひろこ(Brave Mental Orchestra) / 川村あい / 坂本梨奈（BOCCHI。） / 終末のアンセム / 真城はあと（FLAPSTAR） / 葵乃まみ / 吉永愛海（キミイロプロジェクト） / 茉尾百合菜（FLAPSTAR）",
+    "date": "2026-12-22",
+    "venue": "秋葉原ハンドレッド２（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/r4k1l": {
+    "title": "SKIP SHOP Vol.12",
+    "group": "KiraVita / YUTO&KENTO / Find=i / Answers / MC Kai /  Prism︎☆Prince",
+    "date": "2026-12-22",
+    "venue": "S.U.B TOKYO（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/aqd-0": {
+    "title": "PHANTOM CLAW",
+    "group": "matatabi  / KAMuRO / LyricalPopParadox / 狂鳴-ｷｮｳﾒｲ- / ELEVYZ / CRYZ / 妖狐繚乱 / I.VILL",
+    "date": "2026-12-22",
+    "venue": "梅田BANGBOO（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/rapinz_christmaslive2026": {
+    "title": "RapiNz Christmas Live 2026",
+    "group": "RapiNz",
+    "date": "2026-12-22",
+    "venue": "LIVE HOUSE Bloom（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/g4k-2": {
+    "title": "えーすくとあそぼ vo.18",
+    "group": "A.C.E SQUAD",
+    "date": "2026-12-22",
+    "venue": "秋葉原ハンドレッド7（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/nyanfes1222": {
+    "title": "にゃんふぇすクリスマスサーキット2026",
+    "group": "にゃんふぇすクリスマスサーキット2026",
+    "date": "2026-12-22",
+    "venue": "新宿WALLY / 新宿Zirco Tokyo / 新宿DHNoA / 新宿APEXIA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/xtj5o": {
+    "title": "ろりぽっぷ!!!!!!!クリスマス単独ライブvol.21",
+    "group": "ろりぽっぷ!!!!!!!",
+    "date": "2026-12-22",
+    "venue": "COSMICLAB（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/vip_s_pot02": {
+    "title": "Vip$pot. vol.02 ~Xmas Special~",
+    "group": "Vip$",
+    "date": "2026-12-22",
+    "venue": "SHIBUYA SCRAMBLE S MAGNET by SHIBUYA109 7F（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/2h30z": {
+    "title": "ライブ撮影可イベント！  GiRLS POWER LiVESHOT！  ～　もうすぐクリスマス！？SP！　～",
+    "group": "天空のシラバス / 陽乃ほのか / ももいろプロジェクト / TiiL / GP声優アイドル部 / 善木南帆 / 一宮なぎ / 桜音みゆぃ♪ / のーぷらん。 / a-plan。 / 八雲りく",
+    "date": "2026-12-22",
+    "venue": "GOTANDA G4（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/xti3n": {
+    "title": "なぎ生誕祭",
+    "group": "ふぇんりる",
+    "date": "2026-12-22",
+    "venue": "京橋Arc（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/voam9": {
+    "title": "【12/22・18:40 来場チケット】wqwq＆ラストブルー『ソフマップでクリスマス公演』(衣装：クリスマス衣装)",
+    "group": "wqwq / ラストブルー / ※会沢莉々さん・滝本里奈さんはお休みとなります。",
+    "date": "2026-12-22",
+    "venue": "ソフマップAKIBA アミューズメント館 8階（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/jxyy5": {
+    "title": "【12/22・17:45 オンライン特典購入】wqwq＆ラストブルー『ソフマップでクリスマス公演』(衣装：クリスマス衣装)＠ソフマップLIVE",
+    "group": "wqwq / ラストブルー / ※会沢莉々さん・滝本里奈さんはお休みとなります。",
+    "date": "2026-12-22",
+    "venue": "ソフマップYouTubeチャンネルにて配信となります（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/1222_mikashun": {
+    "title": "未完成の瞬き定期公演Vol.14",
+    "group": "未完成の瞬き",
+    "date": "2026-12-22",
+    "venue": "888-世界イチ推せるハウス-（福岡県）",
+    "prefecture": "福岡県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/p37i9": {
+    "title": "12/22(火) オンラインイベント 池永百合 さん",
+    "group": "池永百合さん",
+    "date": "2026-12-22",
+    "venue": "smoothオンライン（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/on-9s": {
+    "title": "12/22(火) オンラインイベント 阿比留あんなさん",
+    "group": "阿比留あんなさん",
+    "date": "2026-12-22",
+    "venue": "smoothオンライン（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/oy1s_": {
+    "title": "ForePro TOUR 2026 TOKYO FINAL「THE IMPACT」WAAARZ編 -KOUHEI LAST LIVE-",
+    "group": "WAAARZ",
+    "date": "2026-12-22",
+    "venue": "aube Shibuya（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/igy9b": {
+    "title": "ForePro TOUR 2026 TOKYO FINAL「THE IMPACT」First Fl∞r編 -YUJI BIRTHDAY LIVE-",
+    "group": "First Fl∞r / ぺトリコール / STRAY DOGS / とらぶるめいと / UNCOEUR",
+    "date": "2026-12-22",
+    "venue": "Shibuya the GAME（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/mh6vb": {
+    "title": "今日から推しじゃだめですか？定期　BEBOP　Vol.3",
+    "group": "レイセイ / アイドル教室NEW / 4Ø4. / CHEReB / now loAding!! / 夕凪のスピカ / 今日から推しじゃだめですか？",
+    "date": "2026-12-22",
+    "venue": "伏見ライオンシアター（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/idolive1222": {
+    "title": "【12/22】IDO-LIVE!!",
+    "group": ".LiNIXLiNE. / PURE ME / XINXIN / AIWO / cleomery / 感情線は時をこえて",
+    "date": "2026-12-22",
+    "venue": "Music Club JANUS（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/amhall1222": {
+    "title": "#PANnana-パンダの指は実は7本ある。- 火曜定期公演12月22日公演",
+    "group": "#PANnana-パンダの指は実は7本ある。- 火曜定期公演12月22日公演",
+    "date": "2026-12-22",
+    "venue": "@梅田amHALL（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/skyxroslast_s": {
+    "title": "SKYXROS解散ライブ　Sチケット前方",
+    "group": "SKYXROS",
+    "date": "2026-12-22",
+    "venue": "代アニLIVEステーション（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/skyxroslast_a": {
+    "title": "SKYXROS解散ライブ　Aチケット後方",
+    "group": "SKYXROS",
+    "date": "2026-12-22",
+    "venue": "代アニLIVEステーション（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/v0unl": {
+    "title": "クリスマスチェキ",
+    "group": "クリスマスチェキ",
+    "date": "2026-12-22",
+    "venue": "レジェンドホール（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/v4a3y": {
+    "title": "12/21(月)2部自社対バンPixy Filene らっきぃとりがー あまでじ Astell 暁 革命軍",
+    "group": "あまでじ / Astell / らっきぃとりが〜 / 革命軍 / 暁 / Filene / Pixy",
+    "date": "2026-12-22",
+    "venue": "キャメロット（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/f77f0": {
+    "title": "12/22(火) 欲愛Dystopia デビューライブ",
+    "group": "欲愛Dystopia",
+    "date": "2026-12-22",
+    "venue": "キャメロット（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/akfav": {
+    "title": "12/22 グラムシュタイン1部 GR RH 黄泉 TA A.B.C(BubbleUp)",
+    "group": "Berreta / ロイヤルハーツ / ティアーズアリア / ぐずり / A.B.C(BubbleUp)",
+    "date": "2026-12-22",
+    "venue": "キャメロット（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/haruphoto1222": {
+    "title": "第2回イルミネーション撮影会",
+    "group": "第2回イルミネーション撮影会",
+    "date": "2026-12-22",
+    "venue": "都内某所（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/87baz": {
+    "title": "あっとふぉむ　しぇあはうす　『マジ京都〜番外編〜』",
+    "group": "田村駿介 / 中島駿 / 西川隆浩 / 白鳥大地",
+    "date": "2026-12-23",
+    "venue": "J:COM　浦安音楽ホール　ハーモニーホール（千葉県）",
+    "prefecture": "千葉県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ie1i7": {
+    "title": "あっとふぉむ　しぇあはうす　『〜くりすますぱーてぃ〜』",
+    "group": "田村駿介 / 中島駿 / 西川隆浩 / 白鳥大地",
+    "date": "2026-12-23",
+    "venue": "J:COM　浦安音楽ホール　ハーモニーホール（千葉県）",
+    "prefecture": "千葉県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/04u78": {
+    "title": "【K-NEXT BOYS 5th ONEMAN LIVE -起こせミラクル-】",
+    "group": "K-NEXT BOYS",
+    "date": "2026-12-23",
+    "venue": "Galaxy Box（福岡県）",
+    "prefecture": "福岡県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/cc_1223": {
+    "title": "Chit Chat定期公演 -Tell Me Everything- Vol.11",
+    "group": "Chit Chat",
+    "date": "2026-12-23",
+    "venue": "888-世界イチ推せるハウス-（福岡県）",
+    "prefecture": "福岡県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/afzt_": {
+    "title": "『土屋礼央の2026年振り返り＆2027年計画発表会』",
+    "group": "土屋礼央",
+    "date": "2026-12-23",
+    "venue": "A Talk Club WOOFER（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/k2zzd": {
+    "title": "シンセレ特別編 〜Vocal Live2026〜",
+    "group": "シンセレ特別編 〜Vocal Live2026〜",
+    "date": "2026-12-23",
+    "venue": "五反田G4（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/bn-v0": {
+    "title": "【一般】The Page vol.28〜クリスマスSP〜【1部】",
+    "group": "Zavage",
+    "date": "2026-12-23",
+    "venue": "HOLIDAY SHINJUKU（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/p7k1q": {
+    "title": "【一般】The Page vol.28〜クリスマスSP〜【2部】",
+    "group": "Zavage",
+    "date": "2026-12-23",
+    "venue": "HOLIDAY SHINJUKU（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/60gn7": {
+    "title": "【2部制】GO!GO!ももたの号　BD発売記念イベント　出演：桃園怜奈・田野憂",
+    "group": "桃園怜奈 / 田野憂",
+    "date": "2026-12-23",
+    "venue": "オンライン",
+    "prefecture": null,
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/note1223": {
+    "title": "青春ノートVol.5 〜クリスマスの放課後〜",
+    "group": "青春ノートVol.5 〜クリスマスの放課後〜",
+    "date": "2026-12-23",
+    "venue": "神田CLUB F#（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/tamamousei": {
+    "title": "たまきあんず2026年年納めトークイベント「猛省」",
+    "group": "たまきあんず",
+    "date": "2026-12-23",
+    "venue": "池尻大橋SWIPE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/manma10": {
+    "title": "【平成のカオスだったライブハウスを再現するかい？vol.10〜そのまんま祟り主催〜】",
+    "group": "そのまんま祟り / ダイバーサバイバー / 愛情たっぷり♡おまじなーる♪ / 林檎を齧った僕たちは。",
+    "date": "2026-12-23",
+    "venue": "SOUNDNOTE AKIHABARA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/unistage1223": {
+    "title": "UNISTAGE 〜 クリスマスはコピーダンスで盛り上がろ！ Day1 〜",
+    "group": "花色日和（青山学院大学） / えるにこすいーとたいむ / 立教アイドル研究会（立教大学） / chocolat lumière（明治大学） / 禁断アドレセンス（東京女子大学） / Tomboys☆（東洋大学） / さよならモラトリアム（慶應義塾大学） / 黒鉄のサワマリン from Prismile（早稲田大学） / SPH mellmuse（上智大学）",
+    "date": "2026-12-23",
+    "venue": "GOTANADA G3（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/jszbv": {
+    "title": "兎実ゆいな生誕カンパ",
+    "group": "兎実ゆいな生誕カンパ",
+    "date": "2026-12-23",
+    "venue": "渋谷DIVE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/vvlv14": {
+    "title": "VVSiS単独公演-VVlv.14-",
+    "group": "VVSiS",
+    "date": "2026-12-23",
+    "venue": "SHIBUYA DIVE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/g_assort_xmas": {
+    "title": "Girls Assort! -クリスマスSP-",
+    "group": "Aim / Pure Palette / キュートアグレッションズ / Twilight Bloom. / ちゅ〜るちゅーぶ / Lyla / ましゅらぶ / きっずりたーん！",
+    "date": "2026-12-23",
+    "venue": "SOUND SPACE DIVA（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/bluedogholiday": {
+    "title": "BLUE DOG HOLIDAY",
+    "group": "こはる / 羽島めい / やよい",
+    "date": "2026-12-23",
+    "venue": "渋谷MsmileBOX（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/4yt78": {
+    "title": "GG Party!!~Xmas編~",
+    "group": "GENTLE GUM",
+    "date": "2026-12-23",
+    "venue": "shibuya aube（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/w0lsa": {
+    "title": "こう生誕祭2026",
+    "group": "君色パティシエ",
+    "date": "2026-12-23",
+    "venue": "BUZZ LIVE 赤坂（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/l-s6v": {
+    "title": "CBCラジオ　ドラ魂キング presents　第七十九回「ド」トーク",
+    "group": "小笠原道大 / 榊原悠介",
+    "date": "2026-12-23",
+    "venue": "CBC1スタホール（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/w4v9o": {
+    "title": "私、おデブ宣言オーディション 「お疲れ様クリスマス忘年会☆」",
+    "group": "私、おデブ宣言候補生",
+    "date": "2026-12-23",
+    "venue": "ファンタジーホール２（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/liplaxmas": {
+    "title": "『ライプラクリスマス前夜祭 -ゆるイベ-』",
+    "group": "『ライプラクリスマス前夜祭 -ゆるイベ-』",
+    "date": "2026-12-23",
+    "venue": "神田明神ホール（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/8x3mc": {
+    "title": "根本宗子の面談室vol.72",
+    "group": "根本宗子",
+    "date": "2026-12-23",
+    "venue": "ロフトプラスワン（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/onewan_crowd": {
+    "title": "めたセン 5th ワンマンライブ「Prologue」 応援プロジェクト",
+    "group": "めたセン",
+    "date": "2026-12-23",
+    "venue": "BEATSTATION（福岡県）",
+    "prefecture": "福岡県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/kayon_12": {
+    "title": "カヨンオンラインお話会 ~12月編~",
+    "group": "カヨン",
+    "date": "2026-12-23",
+    "venue": "Zoom（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/fvya0": {
+    "title": "『Saturation』GAIN.02",
+    "group": "キミノウィルス / 七罠 / 剣豪スレイヤー / FEEQUE / NecroA / Cult of ənigma / RE:MODE / BAGUUU! / クロノ★ジェネシス / WONDER STORY / Lostpilgrim",
+    "date": "2026-12-23",
+    "venue": "大塚FUTURE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/nkgk_25": {
+    "title": "ネコ劇 -NEKO GEKI vol.25-【前売券12/23(水)21:00迄販売中】",
+    "group": "TwinQ / SoRaLis  / Charmpal Link  / ニコニコ♡PRINCESS  / ニコニコ♡LOVERS  / のんちま  / ぴぅきゅーん  / ひなてん！  / ふえるあいどる。  / UNION×CARAT  / 音羽柚凪",
+    "date": "2026-12-23",
+    "venue": "日暮里ネコシアター（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/261223yv": {
+    "title": "ヤバスギルkill MODE.BABE -X'mas Special-",
+    "group": "ArmaElla / ELEVYZ / OROCHI / クモリノチ。 / PLYDE / NO❤︎AF",
+    "date": "2026-12-23",
+    "venue": "名古屋 栄 RAD NINE（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/j8ec2": {
+    "title": "FULL HOUSE PROJECT 単独公演 〜CHRISTMAS SHOW〜",
+    "group": "尾形 春水 / 河野 空愛 / 咲間 葉月 / 瀬戸 こさめ / 花城 輝帆 / 日比谷 聖羅 / 髙乃 彩笑 / さっきー / 白石 みゆう",
+    "date": "2026-12-23",
+    "venue": "秋葉原Venus（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/j367d": {
+    "title": "【あまいものつめあわせ】新メンバープレデビューライブ",
+    "group": "【あまいものつめあわせ】新メンバープレデビューライブ",
+    "date": "2026-12-23",
+    "venue": "アキバステラキューブ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/prettychuu_1223": {
+    "title": "2026年12月23日(木)『脳内全部ぷりちゅーで埋めて？Special Edition -無銭単独公演-』＠WWWX",
+    "group": "Pretty Chuu",
+    "date": "2026-12-23",
+    "venue": "WWWX（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/zw-ff": {
+    "title": "【12/23・18:40 来場チケット】オトメルキュールxソフマップ 定期公演『オールトの雲』🎁ソフマップでクリスマス公演🎁",
+    "group": "オトメルキュール /  衣装：クリスマスコスプレ",
+    "date": "2026-12-23",
+    "venue": "ソフマップAKIBA アミューズメント館 8階（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/miryo": {
+    "title": "【12/23・18:00 オンライン特典】オトメルキュールxソフマップ 定期公演『オールトの雲』🎁ソフマップでクリスマス公演🎁@ソフマップLIVE",
+    "group": "オトメルキュール / 衣装：クリスマスコスプレ",
+    "date": "2026-12-23",
+    "venue": "ソフマップYouTubeチャンネルにて配信となります（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/d7wyq": {
+    "title": "12/23(水)<無銭>1部Pixy Ainsel らっきぃとりが〜 あまでじ Astell 革命 欲愛セブンマン",
+    "group": "あまでじ / Astell / Pixy / Ainsel / 暁 / Sirius / らっきぃとりが〜",
+    "date": "2026-12-23",
+    "venue": "アトリエ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/pn9mg": {
+    "title": "12/23(水)<無銭>2部Pixy Ainsel あまでじ Filene Astell 暁 欲愛セブンマン",
+    "group": "あまでじ / Astell / Pixy / Ainsel / 暁 / Sirius / らっきぃとりが〜",
+    "date": "2026-12-23",
+    "venue": "アトリエ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/2q7er": {
+    "title": "【無料エリア】FULL HOUSE PROJECT 単独公演 〜CHRISTMAS SHOW〜",
+    "group": "尾形 春水 / 河野 空愛 / 咲間 葉月 / 瀬戸 こさめ / 花城 輝帆 / 日比谷 聖羅 / 髙乃 彩笑 / 白石 みゆう / さっきー",
+    "date": "2026-12-23",
+    "venue": "秋葉原Venus（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/mnmz4": {
+    "title": "【CHEReB】第3回 年忘れ プチ 紅白歌合戦",
+    "group": "CHEReB（シェールビー）",
+    "date": "2026-12-23",
+    "venue": "ミーグリstudio\"セブンファイブエイト\"（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/oa9vh": {
+    "title": "ふれふれフレーバー定期公演Vol.11",
+    "group": "ふれふれフレーバー定期公演Vol.11",
+    "date": "2026-12-23",
+    "venue": "sound space DEEP（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/qhtzj": {
+    "title": "K-ROOM STAGE 2026 DAY2",
+    "group": "K-ROOM STAGE 2026 DAY2",
+    "date": "2026-12-24",
+    "venue": "CROSS STAGE SHIBUYA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/tppp2026122401": {
+    "title": "トピパ the LAST",
+    "group": "トピアマルピピ少年団 / 戦国抵抗軍 / tasty rose / 永久のLovin'Struck / LiPAINT",
+    "date": "2026-12-24",
+    "venue": "渋谷スターラウンジ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/tppp2026122402": {
+    "title": "トピピピピピピピ vol.80 - 境界線 -",
+    "group": "トピアマルピピ少年団",
+    "date": "2026-12-24",
+    "venue": "渋谷スターラウンジ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/rpbal": {
+    "title": "12月24日（木）「harevutai IKEBUKURO LIVE SPACE」『ヤツルギ魂クリスマス SPECIAL EVENT (仮)』",
+    "group": "裏原BROTHERZ / 特撮Boyz / 原宿YANKEEZ / 特撮がるず / 鳳神ヤツルギ12 / 電撃!!ライデンマル / もぐもぐ！べじわーるど",
+    "date": "2026-12-24",
+    "venue": "harevutai IKEBUKURO LIVE SPACE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/scfa0": {
+    "title": "おるたなChannel×不思議な宿コラボ【12月24日(木)～12月31日(木)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/t5-ts": {
+    "title": "おるたなChannel×不思議な宿コラボ【1月1日(金)～1月8日(金)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ixgrp": {
+    "title": "おるたなChannel×不思議な宿コラボ【1月9日(土)～1月16日(土)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/4dhxi": {
+    "title": "おるたなChannel×不思議な宿コラボ【1月17日(日)～1月24日(日)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/hu-os": {
+    "title": "おるたな Channel×不思議な宿コラボ【1月25日(月)～2月1日(月)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/w3sgi": {
+    "title": "おるたなChannel×不思議な宿コラボ【2月2日(火)～2月9日(火)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/mvjz6": {
+    "title": "おるたなChannel×不思議な宿コラボ【2月10日(水)～2月17日(水)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/aptu0": {
+    "title": "おるたなChannel×不思議な宿コラボ【2月18日(木)～2月25日(木)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/2_el5": {
+    "title": "おるたなChannel×不思議な宿コラボ【2月26日(金)～2月28日(日)】",
+    "group": "おるたなChannel",
+    "date": "2026-12-24",
+    "venue": "不思議な宿（京都府）",
+    "prefecture": "京都府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/apro_xmas2026": {
+    "title": "A-Project 〜クリスマス編〜",
+    "group": "アナタシア",
+    "date": "2026-12-24",
+    "venue": "横浜YTJホール（神奈川県）",
+    "prefecture": "神奈川県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ulb4y": {
+    "title": "【現地参加】嵐と道井のてっぺん道 クリスマスオフ会",
+    "group": "道井悠 / 嵐(パチスロライター)",
+    "date": "2026-12-24",
+    "venue": "都内某所（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ip6ef": {
+    "title": "【オンライン参加】嵐と道井のてっぺん道 クリスマスオフ会",
+    "group": "道井悠 / 嵐(パチスロライター)",
+    "date": "2026-12-24",
+    "venue": "オンライン",
+    "prefecture": null,
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/fantasydrive-gear01": {
+    "title": "【Crazy Fantasy定期公演】FANTASY DRIVE -GEAR 01-",
+    "group": "タベレナーイ・グミ / ファントム・オブ・ザ・リア / Crazy Fantasy",
+    "date": "2026-12-24",
+    "venue": "浅草橋MANHOLE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/tl85w": {
+    "title": "Journey to Ep.10 〜Xmas SP〜",
+    "group": "Journey to Ep.10 〜Xmas SP〜",
+    "date": "2026-12-24",
+    "venue": "五反田G4（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/1224ama": {
+    "title": "【12/24】甘党なクリスマス2026",
+    "group": "甘党男子",
+    "date": "2026-12-24",
+    "venue": "表参道GROUND（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/lestart_xmas": {
+    "title": "LE:START Xmas",
+    "group": "LastNote / Lovin’ Collection / ミスティックドール",
+    "date": "2026-12-24",
+    "venue": "新栄DAYTRIVE（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/ndg_christmas": {
+    "title": "世界アイドル共和国2026 CHRIST MAS SPECIAL EVENT〜NDGクリスマスイベント〜",
+    "group": "名古屋登竜門 / 滝下 純平 / 尾留川 陽 / 柘植 愛斗 / 樋口 瑛太 / 遙翔 / 中西 悠人 / 碧真 / NARU / ゆうしょう",
+    "date": "2026-12-24",
+    "venue": "世界アイドル共和国 5F WORLD DREAM STAGE（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/yrk0r": {
+    "title": "にゃろめとクリスマス カラオケオフ会",
+    "group": "にゃろめとクリスマス カラオケオフ会",
+    "date": "2026-12-24",
+    "venue": "六本木（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/g4kqk": {
+    "title": "12/24(木)<無銭>１部His ラブホリ",
+    "group": "Historia / Love Holic",
+    "date": "2026-12-24",
+    "venue": "なんばMILULARI　Delight（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/7qkk7": {
+    "title": "12/24(木)<無銭>２部His ラブホリ",
+    "group": "Historia / Love Holic",
+    "date": "2026-12-24",
+    "venue": "なんばMILULARI　Delight（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/yumezyu261224_1": {
+    "title": "『 夢喰充電中vol.146 (1部) 』( 夢喰NEON単独公演 )",
+    "group": "夢喰NEON",
+    "date": "2026-12-24",
+    "venue": "duo MUSIC EXCHANGE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/yumezyu261224_2": {
+    "title": "『 夢喰充電中vol.146 (2部) 』( 夢喰NEON単独公演 )",
+    "group": "夢喰NEON",
+    "date": "2026-12-24",
+    "venue": "duo MUSIC EXCHANGE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/xmas-cube_2026": {
+    "title": "XMAS CUBE 2026",
+    "group": "never2never / クロノ★ジェネシス / LiPAINT / 燦楽景 / 輝澄爽 / 二代目FOR:ACE / SAWAGE / V*2 / YUTO&KENTO / KiraVita / ENGimon / Place Order / 伊藤純平 / LAMP OF ATTRACTION / BLACK JESTER / WARI TO SWARAN / Pulse Beat / アニノマス / Catharsis〜カタルシス〜 / BxB / 具島勇心 / 保育士彼氏 / Mirror5 / Shun",
+    "date": "2026-12-24",
+    "venue": "アキバステラキューブ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/uquqk": {
+    "title": "THE 超 BOYS クリスマスライブ～聖なる夜、いつもと違う俺らに恋して～",
+    "group": "THE超BOYS",
+    "date": "2026-12-24",
+    "venue": "SHIDAXカルチャーホール（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
+  },
+  "https://livepocket.jp/e/funfun_step66": {
+    "title": "FUN×FUN単独公演「ふぁんたすてぃっく！Step66〜クリスマスSP〜」",
+    "group": "FUN×FUN単独公演「ふぁんたすてぃっく！Step66〜クリスマスSP〜」",
+    "date": "2026-12-24",
+    "venue": "SHIBUYA ONE5（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-19T16:34:26Z"
   }
 }
