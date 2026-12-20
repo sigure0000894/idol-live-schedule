@@ -218700,5 +218700,32 @@
     "prefecture": "広島県",
     "source": "eplus（アイドル）",
     "firstSeen": "2026-12-19T20:57:35Z"
+  },
+  "https://livepocket.jp/e/dnyio": {
+    "title": "流田Project Presents 〜MASK de ROCK Vol.8〜",
+    "group": "流田Project / 徳井青空 / 河野万里奈 / 原田謙太",
+    "date": "2027-02-23",
+    "venue": "高田馬場CLUB PHASE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-20T03:22:38Z"
+  },
+  "https://livepocket.jp/e/he82x": {
+    "title": "【先着】星野琴 撮影会 1月23日",
+    "group": "星野琴",
+    "date": "2027-01-23",
+    "venue": "新宿バービーハウススタジオ（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-20T03:22:38Z"
+  },
+  "https://ticketdive.com/event/queen_princess0115": {
+    "title": " HEROINES presents 女性限定LIVE 「＃キュープリ -Queen&Princess-」",
+    "group": " HEROINES presents 女性限定LIVE 「＃キュープリ -Queen&Princess-」",
+    "date": "2027-01-15",
+    "venue": "ステラボール",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-20T03:22:39Z"
   }
 }
