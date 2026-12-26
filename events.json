@@ -225702,5 +225702,41 @@
     "prefecture": null,
     "source": "TicketDive（新着エントリー）",
     "firstSeen": "2026-12-26T17:23:23Z"
+  },
+  "https://eplus.jp/sf/detail/2345170001-P0030478P021001": {
+    "title": "STU48 STU48「アイドルの夜明け」公演～尾崎世里花生誕祭～",
+    "group": "STU48 STU48「アイドルの夜明け」公演～尾崎世里花生誕祭～",
+    "date": "2027-01-11",
+    "venue": "STU48広島劇場(広島クラブクアトロ)（広島県）",
+    "prefecture": "広島県",
+    "source": "eplus（アイドル）",
+    "firstSeen": "2026-12-26T21:27:31Z"
+  },
+  "https://eplus.jp/sf/detail/2345170001-P0030479P021001": {
+    "title": "STU48 STU48「アイドルの夜明け」公演～北澤苺生誕祭～",
+    "group": "STU48 STU48「アイドルの夜明け」公演～北澤苺生誕祭～",
+    "date": "2027-01-18",
+    "venue": "STU48広島劇場(広島クラブクアトロ)（広島県）",
+    "prefecture": "広島県",
+    "source": "eplus（アイドル）",
+    "firstSeen": "2026-12-26T21:27:31Z"
+  },
+  "https://eplus.jp/sf/detail/2345170001-P0030480P021001": {
+    "title": "STU48 STU48「アイドルの夜明け」公演～渡辺菜月生誕祭～",
+    "group": "STU48 STU48「アイドルの夜明け」公演～渡辺菜月生誕祭～",
+    "date": "2027-01-19",
+    "venue": "STU48広島劇場(広島クラブクアトロ)（広島県）",
+    "prefecture": "広島県",
+    "source": "eplus（アイドル）",
+    "firstSeen": "2026-12-26T21:27:31Z"
+  },
+  "https://eplus.jp/sf/detail/3800110001-P0030016P021001": {
+    "title": "成瀬瑛美 ☆モーレツ生誕祭2027!!!☆～節絶祝来☆SPECIAL!!!☆～",
+    "group": "成瀬瑛美 ☆モーレツ生誕祭2027!!!☆～節絶祝来☆SPECIAL!!!☆～",
+    "date": "2027-02-27",
+    "venue": "ANTHEM AKIBA（東京都）",
+    "prefecture": "東京都",
+    "source": "eplus（アイドル）",
+    "firstSeen": "2026-12-26T21:27:31Z"
   }
 }
