@@ -224388,5 +224388,41 @@
     "prefecture": "東京都",
     "source": "eplus（アイドル）",
     "firstSeen": "2026-12-26T00:59:03Z"
+  },
+  "https://livepocket.jp/e/u2n5_": {
+    "title": "オンリーオンナイト presents <オンリーでロンリーな夜に踊りましょう～iwao誕生日おめでとう～>",
+    "group": "SUPERSTARJULIE / オンリーオンナイト / Re:Blue / SAYAKA YAMAGUCHI",
+    "date": "2027-02-07",
+    "venue": "下北沢Laguna（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-26T09:28:53Z"
+  },
+  "https://livepocket.jp/e/liveaudio_offshore": {
+    "title": "［LIVE AUDIO］HEADPHONE LIVE by Offshore",
+    "group": "Offshore",
+    "date": "2026-12-28",
+    "venue": "オンライン",
+    "prefecture": null,
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-26T09:28:53Z"
+  },
+  "https://ticketdive.com/event/NJZPJfLB8Jn89x59uSBW": {
+    "title": "[兵庫公演]「もうひとつの場所 」 -The Other Place- after Antigone ",
+    "group": "[兵庫公演]「もうひとつの場所 」 -The Other Place- after Antigone ",
+    "date": "2027-05-22",
+    "venue": "兵庫県立芸術文化センター 阪急中ホール",
+    "prefecture": "兵庫県",
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-26T09:28:55Z"
+  },
+  "https://ticketdive.com/event/zuttomo4th": {
+    "title": "ZUTTOMOTTO 4th Anniversary Live 『〜チカイサガシ〜』",
+    "group": "ZUTTOMOTTO 4th Anniversary Live 『〜チカイサガシ〜』",
+    "date": "2027-02-24",
+    "venue": "恵比寿ザ・ガーデンホール",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-26T09:28:55Z"
   }
 }
