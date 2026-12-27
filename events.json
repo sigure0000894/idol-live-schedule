@@ -225756,5 +225756,86 @@
     "prefecture": "東京都",
     "source": "livepocket（ファン・アイドル）",
     "firstSeen": "2026-12-27T04:01:42Z"
+  },
+  "https://livepocket.jp/e/tune-file_7": {
+    "title": "tune time capsule presents　tune file vol.7",
+    "group": "tune time capsule / POLARiS",
+    "date": "2027-01-13",
+    "venue": "OSAKA MUSE（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://livepocket.jp/e/snbk213": {
+    "title": "心臓爆発日和-SHIBUYA213- [eggman 46th Anniversary Special!!]",
+    "group": "Broken my toybox / PURPLE BUBBLE",
+    "date": "2027-03-16",
+    "venue": "shibuya eggman（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://livepocket.jp/e/7d4s1": {
+    "title": "月下美人vol.2 presented by Y-music",
+    "group": "kasa / ひいの / 詩織 / 朱焔のゐ / 黒鉄イザナ(１部のみ) / チトセ翠(１部のみ) / 七々夏のめ(2部のみ) / [ゲスト] Nうさ / [公募枠] 捺(１部のみ) / [公募枠]  ナナシカ(2部のみ) / [SPゲスト] ???(2部のみ)",
+    "date": "2027-03-27",
+    "venue": "心斎橋CLAPPER（大阪府）",
+    "prefecture": "大阪府",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://livepocket.jp/e/6sewx": {
+    "title": "証明 -vol.11-",
+    "group": "かんぺきな星 / シベリアンハスキー / Blue rose paradigm / リュベンス",
+    "date": "2027-02-08",
+    "venue": "渋谷チェルシーホテル（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://livepocket.jp/e/6300f": {
+    "title": "RADOL",
+    "group": "PLYDE / Vilage in Maier / CRYZ / アクリム / フェノメナ / SiLENT←NOiSE / CYCLONISTA",
+    "date": "2027-01-18",
+    "venue": "栄 R.A.D（愛知県）",
+    "prefecture": "愛知県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://livepocket.jp/e/r7ih7": {
+    "title": "吉祥寺ワープpresents 「SMALL LAKE!!」",
+    "group": "健やかなる子ら / 1inamillion",
+    "date": "2027-02-23",
+    "venue": "吉祥寺WARP（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://livepocket.jp/e/f2rnu": {
+    "title": "《一般販売》『新・マリリが逢いたい vol.2』-ゲスト ごぼう先生-",
+    "group": "奥津マリリ / ごぼう先生",
+    "date": "2027-02-06",
+    "venue": "LOFT9 Shibuya（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-27T12:40:04Z"
+  },
+  "https://eplus.jp/sf/detail/4651480001-P0030001P021001": {
+    "title": "inkey oops 『10th Anniversary～また春に出逢いましょう～』",
+    "group": "inkey oops 『10th Anniversary～また春に出逢いましょう～』",
+    "date": "2027-05-03",
+    "venue": "Shibuya Milkyway（東京都）",
+    "prefecture": "東京都",
+    "source": "eplus（アイドル）",
+    "firstSeen": "2026-12-27T12:40:22Z"
+  },
+  "https://ticketdive.com/event/thanx2026": {
+    "title": "RAD iD LIVE-THANX2026-",
+    "group": "RAD iD LIVE-THANX2026-",
+    "date": "2026-12-28",
+    "venue": "ElectricLadyLand & ellFITS ALL",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-27T12:40:23Z"
   }
 }
