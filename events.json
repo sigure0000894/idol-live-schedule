@@ -228681,5 +228681,77 @@
     "prefecture": null,
     "source": "TicketDive（新着エントリー）",
     "firstSeen": "2026-12-30T04:45:01Z"
+  },
+  "https://livepocket.jp/e/u-cm1": {
+    "title": "虹の黄昏のブリバリサミット VOL.048",
+    "group": "虹の黄昏",
+    "date": "2027-01-26",
+    "venue": "阿佐ヶ谷ロフトA（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://livepocket.jp/e/s31m5": {
+    "title": "CROW MUSIC PRESENTS CRUSH vol.36",
+    "group": "おしゃぶり。 / CHAOSS / Lumières",
+    "date": "2027-02-22",
+    "venue": "上野音横丁（神奈川県）",
+    "prefecture": "神奈川県",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://livepocket.jp/e/ree1e": {
+    "title": "月乃りりか卒業公演～Dear Memories 月が綺麗な夜に～",
+    "group": "SAI²Rium / 1/2Diary",
+    "date": "2027-01-22",
+    "venue": "白金高輪SELENE b2（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://livepocket.jp/e/themeless_2ndanniv": {
+    "title": "themeless vol.25 2nd anniversary",
+    "group": "仮屋ナオト(band) / 東京パピーズ / 飛行楽園 / Glimpse Group",
+    "date": "2027-02-04",
+    "venue": "shimokitazawa THREE（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://livepocket.jp/e/67mw3": {
+    "title": "JAMDOL vol.5",
+    "group": "終末のステラ / Lily / Rociena / BrainBeat / TIGHT / Village in Maier / きゃらめるもんすたーず / 仮面女子",
+    "date": "2027-01-31",
+    "venue": "西永福JAM（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://livepocket.jp/e/270315": {
+    "title": "夢現-ムゲン- -SHIBUYA14-  no-no全国ツアー 「 こわしてみて、きっとできるよ 」 - \"Slay / Feel good Friday\" release tour -",
+    "group": "no-no / Blue rose paradigm / Adam’s miss / kilaku。 / camellia",
+    "date": "2027-03-15",
+    "venue": "shibuya eggman（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://livepocket.jp/e/rrlzy": {
+    "title": "や団トークライブ『や団定食』東京公演",
+    "group": "や団 / 本間キッド / 中嶋享 / ロングサイズ伊藤",
+    "date": "2027-01-08",
+    "venue": "ロフトプラスワン（東京都）",
+    "prefecture": "東京都",
+    "source": "livepocket（ファン・アイドル）",
+    "firstSeen": "2026-12-30T13:41:32Z"
+  },
+  "https://ticketdive.com/event/heroinesnewyear-20270104": {
+    "title": "HEROINES NEW YEAR",
+    "group": "HEROINES NEW YEAR",
+    "date": "2027-01-04",
+    "venue": "Kanadevia Hall",
+    "prefecture": null,
+    "source": "TicketDive（新着エントリー）",
+    "firstSeen": "2026-12-30T13:41:33Z"
   }
 }
